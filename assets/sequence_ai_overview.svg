@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="700" viewBox="0 0 1180 700" role="img" aria-labelledby="title desc">
+  <title id="title">Sequence AI model comparison</title>
+  <desc id="desc">A visual comparison of general LLM ideas, Enformer, and DNABERT-2 for gene regulation.</desc>
+  <rect width="1180" height="700" fill="#f7f8fb"/>
+  <text x="60" y="62" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#172033">Sequence AI for Gene Regulation</text>
+  <text x="60" y="96" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#4a5568">Different sequence models answer different biological questions.</text>
+
+  <rect x="60" y="140" width="310" height="420" rx="8" fill="#ffffff" stroke="#cad3e0"/>
+  <text x="92" y="185" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#172033">LLM Idea</text>
+  <text x="92" y="225" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#334155">Learn sequence patterns</text>
+  <text x="92" y="256" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#334155">Convert tokens into embeddings</text>
+  <text x="92" y="287" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#334155">Use attention to compare positions</text>
+  <rect x="92" y="330" width="226" height="54" rx="6" fill="#edf2ff" stroke="#9fb7ff"/>
+  <text x="112" y="363" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#243b7a">ACGTGATAAGCGT</text>
+  <path d="M205 402 L205 448" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="106" y="468" width="198" height="46" rx="6" fill="#e8f6ef" stroke="#8ccca5"/>
+  <text x="129" y="497" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1f5132">sequence vector</text>
+
+  <rect x="435" y="140" width="310" height="420" rx="8" fill="#ffffff" stroke="#cad3e0"/>
+  <text x="467" y="185" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#172033">Enformer</text>
+  <text x="467" y="225" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#334155">Long DNA context</text>
+  <text x="467" y="256" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#334155">Expression-linked tracks</text>
+  <text x="467" y="287" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#334155">Chromatin and TF signal</text>
+  <rect x="467" y="326" width="226" height="56" rx="6" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="486" y="360" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#7c2d12">~200 kb DNA window</text>
+  <path d="M580 402 L580 448" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="467" y="468" width="226" height="54" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="494" y="500" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#7f1d1d">functional track outputs</text>
+
+  <rect x="810" y="140" width="310" height="420" rx="8" fill="#ffffff" stroke="#cad3e0"/>
+  <text x="842" y="185" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#172033">DNABERT-2</text>
+  <text x="842" y="225" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#334155">Genome foundation model</text>
+  <text x="842" y="256" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#334155">Learned DNA tokens</text>
+  <text x="842" y="287" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#334155">Fine-tuned for specific tasks</text>
+  <rect x="842" y="326" width="226" height="56" rx="6" fill="#ecfeff" stroke="#67e8f9"/>
+  <text x="860" y="360" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#155e75">shorter sequence windows</text>
+  <path d="M955 402 L955 448" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="842" y="468" width="226" height="54" rx="6" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="878" y="500" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#14532d">embedding or class</text>
+
+  <rect x="160" y="610" width="860" height="44" rx="8" fill="#172033"/>
+  <text x="196" y="638" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ffffff">Model choice follows the biological question: long-range functional genomics vs reusable sequence representation.</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L6,3 z" fill="#64748b"/>
+    </marker>
+  </defs>
+</svg>
+
